@@ -51,7 +51,9 @@ the entire process of how an AI built our Terrier friend.
 
 ### Step 4: Animation!
 
-The fourth step involved creating animations for our perro! We defined animations for stand, walk, and eat states. Instructions for implementing these animations and the model into Minetest have been documented.
+Here Jules messed up and created a json for animation. He also created an mtl file so that he has a colour now... some things still have to be done manually but its a start to go on...
+
+![Third Output - Blockbench](screenshots/output-3.png)
 
 ## 💡 Conclusion
 
