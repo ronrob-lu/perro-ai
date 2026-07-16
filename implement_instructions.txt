@@ -1,0 +1,11 @@
+Create a Minetest mod to insert our dog model into the game.
+
+The 3D model is in the `.obj` format and consists of distinct mesh parts representing body parts of the dog.
+These objects are named: `Body`, `Neck`, `Head`, `Snout`, `Nose`, `Collar`, `EarRight`, `EarLeft`, `LegFrontRight`, `LegFrontLeft`, `LegBackRight`, `LegBackLeft`, and `Tail`.
+
+You should configure the entity definition to use the model file `models/dog.obj` and the texture file `textures/dog.png`.
+
+The keyframe animations for the dog have already been created and are located in `models/dog_animations.json`. This JSON file defines the bone rotations and positions for the `stand`, `walk`, and `eat` states.
+
+Please implement the lua code required to parse this json file (or convert its data structure into your lua mod logic) and apply these rotations/translations to the bone structures to play the animations in Minetest.
+Make sure to implement the logic to switch between these animations correctly based on the dog's state in the mod (e.g. standing still, moving, eating).

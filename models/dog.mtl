@@ -1,0 +1,3 @@
+# Material Template Library for Minetest Dog Model
+newmtl dog_material
+map_Kd ../textures/dog.png
