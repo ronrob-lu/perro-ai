@@ -49,12 +49,13 @@ built a recognizable dog from scratch. It's an excellent start!
 The third step of our journey is the creation of this very README, documenting
 the entire process of how an AI built our Terrier friend.
 
-### Step 4: The Future (Animation!)
+### Step 4: Animation!
 
-Looking ahead, the fourth step will involve animating the perro in Blockbench—or
-perhaps letting the AI take a crack at animating it too!
+The fourth step involved creating animations for our perro! We defined animations for stand, walk, and eat states. Instructions for implementing these animations and the model into Minetest have been documented.
 
 ## 💡 Conclusion
+
+*(Note: This conclusion reflects the state of the project after Step 3)*
 
 I am more than a little impressed by the AI's performance. It successfully
 navigated the complexities of 3D modeling for a specific engine. This serves
